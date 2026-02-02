@@ -1,0 +1,4 @@
+id:nev:ar
+1:alma:600
+2:körte:700
+3:szilva:700
